@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "topic": "Magnitudes y unidades del SI",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "En una práctica de biofísica se registran fuerza muscular, desplazamiento articular y tiempo de ejecución. ¿Cuáles afirmaciones son correctas desde el Sistema Internacional de Unidades?",
+      "statements": [
+        "La fuerza se expresa en newton, unidad derivada equivalente a kg·m/s².",
+        "El desplazamiento angular se expresa exclusivamente en metros.",
+        "El tiempo se expresa en segundos y permite calcular tasas o velocidades.",
+        "La masa corporal se expresa en kilogramo, una unidad base del SI."
+      ],
+      "options": {
+        "A": "1, 3 y 4 son correctas.",
+        "B": "1 y 2 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Todas son correctas."
+      },
+      "correct": "A",
+      "feedback": "La fuerza es una unidad derivada del SI; el tiempo se expresa en segundos y la masa en kilogramos. El desplazamiento angular suele expresarse en radianes, no exclusivamente en metros."
+    },
+    {
+      "topic": "Análisis dimensional",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "Un estudiante propone que la presión puede calcularse como fuerza dividida entre área. ¿Qué opción interpreta mejor esa relación?",
+      "statements": [
+        "La presión tiene dimensión de fuerza por unidad de superficie.",
+        "Si la misma fuerza se distribuye en mayor área, la presión disminuye.",
+        "La presión se expresa en pascal, equivalente a N/m².",
+        "La presión aumenta cuando aumenta el área, aunque la fuerza permanezca constante."
+      ],
+      "options": {
+        "A": "1, 2 y 3 son correctas.",
+        "B": "1 y 4 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Solo 3 y 4 son correctas."
+      },
+      "correct": "A",
+      "feedback": "La presión es fuerza dividida entre área. Por eso, si el área aumenta y la fuerza no cambia, la presión disminuye. El pascal equivale a N/m²."
+    },
+    {
+      "topic": "Gradiente",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "En fisiología, un gradiente permite explicar el movimiento de sustancias, calor o cargas. ¿Cuál opción representa mejor este concepto?",
+      "statements": [
+        "Un gradiente implica diferencia entre dos regiones.",
+        "El flujo suele ocurrir desde mayor hacia menor potencial, si no hay barreras activas que lo impidan.",
+        "Sin diferencia de concentración, presión, temperatura o potencial eléctrico, el flujo pasivo tiende a disminuir.",
+        "Un gradiente solo existe en sistemas químicos, no en sistemas mecánicos."
+      ],
+      "options": {
+        "A": "1, 2 y 3 son correctas.",
+        "B": "1 y 4 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Todas son correctas."
+      },
+      "correct": "A",
+      "feedback": "El gradiente es una diferencia espacial de una variable. Puede ser químico, térmico, eléctrico, mecánico o de presión; no se limita a sistemas químicos."
+    },
+    {
+      "topic": "Flujo y resistencia",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "En un modelo básico, el flujo aumenta cuando aumenta el gradiente impulsor y disminuye cuando aumenta la resistencia. ¿Qué afirmaciones son coherentes?",
+      "statements": [
+        "Mayor resistencia tiende a reducir el flujo, si el gradiente permanece constante.",
+        "Mayor gradiente tiende a aumentar el flujo, si la resistencia permanece constante.",
+        "La resistencia facilita siempre el flujo.",
+        "El concepto puede aplicarse al flujo sanguíneo, ventilatorio o de calor."
+      ],
+      "options": {
+        "A": "1, 2 y 4 son correctas.",
+        "B": "1 y 3 son correctas.",
+        "C": "3 y 4 son correctas.",
+        "D": "Todas son correctas."
+      },
+      "correct": "A",
+      "feedback": "En un modelo general, flujo ≈ gradiente/resistencia. La resistencia no facilita el flujo; lo limita."
+    },
+    {
+      "topic": "Presión",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "Durante la bipedestación, distintas zonas del pie soportan carga corporal. ¿Qué interpretación biofísica es más adecuada?",
+      "statements": [
+        "La presión depende de la fuerza aplicada y del área de contacto.",
+        "A igual fuerza, una menor área de apoyo aumenta la presión.",
+        "La presión plantar puede cambiar si cambia la distribución del peso.",
+        "La presión es independiente del área de contacto."
+      ],
+      "options": {
+        "A": "1, 2 y 3 son correctas.",
+        "B": "1 y 4 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Solo 4 es correcta."
+      },
+      "correct": "A",
+      "feedback": "La presión depende de fuerza y área. Por eso, cambios en apoyo, superficie de contacto o distribución del peso modifican la presión plantar."
+    },
+    {
+      "topic": "Energía mecánica",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "Un estudiante sube escaleras y eleva su centro de masa. ¿Cuál análisis básico es correcto?",
+      "statements": [
+        "Al elevar el centro de masa aumenta la energía potencial gravitatoria.",
+        "El trabajo mecánico se relaciona con fuerza y desplazamiento.",
+        "El gasto energético biológico no siempre equivale exactamente al trabajo mecánico externo.",
+        "La energía desaparece cuando termina el movimiento."
+      ],
+      "options": {
+        "A": "1, 2 y 3 son correctas.",
+        "B": "1 y 4 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Todas son correctas."
+      },
+      "correct": "A",
+      "feedback": "La energía no desaparece; se transforma. En el cuerpo humano, parte de la energía metabólica se transforma en trabajo mecánico y parte se disipa como calor."
+    },
+    {
+      "topic": "Temperatura y calor",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "En una actividad física moderada aumenta la producción de calor corporal. ¿Qué afirmaciones son correctas?",
+      "statements": [
+        "La temperatura se relaciona con el estado térmico del cuerpo.",
+        "El calor puede transferirse por conducción, convección, radiación y evaporación.",
+        "La sudoración contribuye a disipar calor por evaporación.",
+        "Temperatura y calor son exactamente lo mismo."
+      ],
+      "options": {
+        "A": "1, 2 y 3 son correctas.",
+        "B": "1 y 4 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Todas son correctas."
+      },
+      "correct": "A",
+      "feedback": "Temperatura y calor no son lo mismo. La temperatura describe el estado térmico; el calor es energía en transferencia por diferencia térmica."
+    },
+    {
+      "topic": "Membrana y transporte",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "Una membrana celular separa medios con diferentes concentraciones de iones. ¿Qué opción describe mejor su papel biofísico?",
+      "statements": [
+        "La membrana puede actuar como barrera selectiva.",
+        "Los gradientes electroquímicos influyen en el movimiento iónico.",
+        "El transporte puede ser pasivo o activo según el mecanismo y el gasto energético.",
+        "La membrana permite el paso libre de cualquier sustancia en cualquier dirección."
+      ],
+      "options": {
+        "A": "1, 2 y 3 son correctas.",
+        "B": "1 y 4 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Todas son correctas."
+      },
+      "correct": "A",
+      "feedback": "La membrana no es una puerta libre para todo. Su selectividad permite mantener gradientes fundamentales para la excitabilidad, el volumen celular y la señalización."
+    },
+    {
+      "topic": "Retroalimentación",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "La regulación de la temperatura corporal suele explicarse mediante retroalimentación negativa. ¿Qué afirmaciones son coherentes?",
+      "statements": [
+        "La retroalimentación negativa tiende a reducir la desviación respecto a un rango funcional.",
+        "Si aumenta mucho la temperatura, se activan respuestas que favorecen la disipación de calor.",
+        "La retroalimentación positiva amplifica la desviación inicial.",
+        "La retroalimentación negativa siempre destruye el sistema."
+      ],
+      "options": {
+        "A": "1, 2 y 3 son correctas.",
+        "B": "1 y 4 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Todas son correctas."
+      },
+      "correct": "A",
+      "feedback": "La retroalimentación negativa estabiliza; no destruye el sistema. La positiva amplifica procesos y debe estar regulada en contextos fisiológicos."
+    },
+    {
+      "topic": "Biomecánica básica",
+      "difficulty": "Media",
+      "points": 1,
+      "stem": "En una palanca musculoesquelética, el músculo genera fuerza alrededor de una articulación. ¿Qué opción es más adecuada?",
+      "statements": [
+        "El torque depende de la fuerza y del brazo de momento.",
+        "A mayor brazo de momento, una misma fuerza puede generar mayor torque.",
+        "Las articulaciones pueden analizarse como ejes de rotación simplificados.",
+        "El torque no tiene relación con la distancia al eje."
+      ],
+      "options": {
+        "A": "1, 2 y 3 son correctas.",
+        "B": "1 y 4 son correctas.",
+        "C": "2 y 4 son correctas.",
+        "D": "Todas son correctas."
+      },
+      "correct": "A",
+      "feedback": "El torque depende de la fuerza y la distancia perpendicular al eje de rotación. Es una idea central para comprender palancas musculoesqueléticas."
+    }
+  ]
+}
